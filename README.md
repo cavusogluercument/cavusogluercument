@@ -1,54 +1,261 @@
-### Hi there 👋
 
+<h1 align="center">Ercüment Çavuşoğlu</h1>
+
+<h3 align="center">
+Electrical & Electronics Engineer | MSc
+</h3>
+
+<p align="center">
+Artificial Intelligence • Embedded Systems • Software Engineering • Research & Development
+</p>
+
+<p align="center">
+  <a href="https://github.com/cavusogluercument">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Electrical+%26+Electronics+Engineer;Artificial+Intelligence+%26+Machine+Learning;Embedded+Systems+%26+Robotics;Software+Engineering+%26+Development;Engineering+Research+%26+Innovation" alt="Typing SVG"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/cavusogluercument/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:cavusogludeveloper@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/cavusogluercument">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## About Me
+
+I am an Electrical and Electronics Engineer with a Master's degree in Electrical and Electronics Engineering and an additional academic background in Computer Programming.
+
+My interests focus on the intersection of artificial intelligence, embedded systems, software engineering, electronics, and scientific research.
+
+I am passionate about developing reliable engineering solutions, applying computational methods to real-world problems, and integrating hardware and software technologies.
+
+- Artificial Intelligence and Machine Learning
+- Embedded Systems and Microcontrollers
+- Robotics and Autonomous Systems
+- Software Engineering and Algorithm Development
+- Signal and Image Processing
+- Control Systems and Automation
+- Power Electronics and Energy Systems
+- Scientific Research and Engineering Simulation
+
+---
+
+## Education
+
+| Degree | Field |
+|---|---|
+| Master of Science (MSc) | Electrical and Electronics Engineering |
+| Bachelor of Science (BSc) | Electrical and Electronics Engineering |
+| Associate Degree | Computer Programming |
+
+**Master's University:** Giresun University
+
+**Master's GPA:** 3.75 / 4.00
+
+---
+
+## Research & Academic Studies
+
+### Master's Thesis
+
+**Machine Learning Predictions of Cross Sections for the Production of Tungsten-183 and Chromium-52 Isotopes via (n,2n) Reactions**
+
+Research areas:
+
+- Machine Learning
+- Nuclear Reaction Cross-Section Prediction
+- Scientific Data Analysis
+- Computational Modeling
+- Regression Algorithms
+- Model Training and Evaluation
+- Python-Based Scientific Computing
+
+---
+
+## Technical Skills
+
+### Programming Languages
 
 <p>
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?&font=IBM+Plex+Sans&color=abcdef&size=20&lines=Welcome+to+my+GitHub+Profile!;I'm+a+Fullstack+Developer;I'm+a+Frontend+Developer;I'm+a+Backend+Developer" /></a>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,matlab" />
 </p>
 
-<b>🔭 I am currently looking for a good chance as a Front-end Developer or Back-end Developer🌱</b><br/><br/>
-<b>🌱 I'm currently learning</b> 😂<br/><br/>
-<b>🤔 I'm looking for help with Flutter front-end developer</b><br/><br/>
-<b>🥅 Goals for 2023: Developing an application that will make its voice heard in the world 🌎 <br/><br/>
-<b>⚡ Fun fact: İ love swimming 🏊‍♀, İ usually like research and reading 🔎📚, 🛍 <br/><br/>
+### Artificial Intelligence & Data Science
 
-
-
-
-
-<img src="https://res.cloudinary.com/practicaldev/image/fetch/s--E4gnEuy_--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_66%2Cw_880/https://dev-to-uploads.s3.amazonaws.com/uploads/articles/233m04x0r0lv60payria.gif"> <br/><br/>
-
-  
-  
- 
-<img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25"><b>Github Stats :</b>
-<p width="100%">
-<a href="https://github.com/cavusogluercument">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=cavusogluercument&show_icons=true&theme=midnight-purple&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=cavusogluercument&layout=compact&langs_count=8&theme=midnight-purple"/>
-</a>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
 </p>
 
-<h3 align="left" >Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Object Detection
+- YOLO
+- NumPy
+- Pandas
+- Matplotlib
+- Scientific Computing
+- Data Analysis
 
-<h3 align="left">Follow Me:</h3>
+### Embedded Systems & Electronics
 
-<div align="left">
-   <a href="https://www.linkedin.com/in/cavusogluercument/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="linkedin logo"  />
+<p>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
+</p>
+
+- STM32
+- ARM Cortex-M
+- Arduino
+- ESP32 / ESP8266
+- Embedded C / C++
+- Microcontroller Programming
+- Sensor Integration
+- Hardware-Software Integration
+- PCB Design
+
+### Engineering & Simulation
+
+<p>
+  <img src="https://skillicons.dev/icons?i=matlab" />
+</p>
+
+- MATLAB
+- Simulink
+- Simscape Electrical
+- Altium Designer
+- KiCad
+- Proteus
+- Multisim
+- AutoCAD Electrical
+- Control Systems
+- Power Electronics
+
+### Web & Software Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,django,nodejs" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+- SQL
+- Relational Database Management
+
+### Development Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,vscode,visualstudio,postman" />
+</p>
+
+- Git and Version Control
+- GNU Make
+- GCC / G++
+- Continuous Integration
+- Automated Functional Testing
+- Cross-Platform Development
+- Software Debugging
+
+---
+
+## Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| EQUAL-GATE | Active battery balancing research and simulation | MATLAB, Simulink, Simscape |
+| Nuclear Cross-Section Prediction | Machine learning-based scientific prediction | Python, Machine Learning |
+| Agricultural UGV | Unmanned ground vehicle development | STM32, Arduino, Embedded Systems |
+| Solar Tracking System | Solar energy tracking and control | Electronics, Control Systems |
+| [C++ Stack-Based Text Editor](https://github.com/cavusogluercument/cpp-stack-text-editor) | Command-line text editor with stack-based undo operations | C++17, Stack, GNU Make |
+| [C++ Matrix-Based Text Encoder](https://github.com/cavusogluercument/cpp-matrix-text-encoder) | Matrix-based text transformation and file processing | C++17, Algorithms, Matrix |
+| [C++ Divisible Sum Pairs](https://github.com/cavusogluercument/cpp-divisible-sum-pairs) | Index-pair identification using modular arithmetic | C++17, Algorithms, Pointers |
+
+---
+
+## Engineering & Research Interests
+
+- Artificial Intelligence and Intelligent Systems
+- Embedded Software Development
+- Autonomous Robotics
+- Computer Vision and Image Processing
+- Digital Signal Processing
+- Battery Management Systems
+- Active Cell Balancing
+- Renewable Energy Systems
+- Control Engineering
+- Scientific Computing
+- Engineering Optimization
+- Hardware and Software Co-Design
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=cavusogluercument&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cavusogluercument&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=cavusogluercument&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+---
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cavusogluercument&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
+</p>
+
+---
+
+## Professional Interests
+
+I am interested in professional opportunities and research collaborations in:
+
+- Artificial Intelligence Engineering
+- Machine Learning Engineering
+- Embedded Software Engineering
+- Research and Development Engineering
+- Robotics and Autonomous Systems
+- Electrical and Electronics Engineering
+- Software Engineering
+- Industrial Automation
+
+---
+
+## Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/cavusogluercument/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
- 
-  <a href="cavusogludeveloper@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="gmail logo"  />
+  <a href="mailto:cavusogludeveloper@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-</div>
+  <a href="https://github.com/cavusogluercument">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
-###
+---
 
-<h3 align="left">Achievements:</h3>
+<p align="center">
+  <i>Engineering solutions through research, innovation, and technology.</i>
+</p>
 
-###
-
-<div align="left">
-<img src="https://github-profile-trophy.vercel.app/?username=sultankeles&theme=react"/>
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=cavusogluercument&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+</p>
