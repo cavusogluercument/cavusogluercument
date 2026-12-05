@@ -200,11 +200,21 @@ Research areas:
 
 ---
 
+
 ## GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=cavusogluercument&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cavusogluercument&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages"/>
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cavusogluercument&theme=github_dark" alt="GitHub Profile Details"/>
+</p>
+
+<p align="center">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cavusogluercument&theme=github_dark" alt="GitHub Statistics"/>
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cavusogluercument&theme=github_dark" alt="Repositories per Language"/>
+</p>
+
+<p align="center">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cavusogluercument&theme=github_dark" alt="Most Committed Languages"/>
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=cavusogluercument&theme=github_dark&utcOffset=3" alt="Productive Time"/>
 </p>
 
 <p align="center">
@@ -213,13 +223,7 @@ Research areas:
 
 ---
 
-## Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cavusogluercument&theme=github-compact&hide_border=true" alt="GitHub Activity Graph"/>
-</p>
-
----
 
 ## Professional Interests
 
