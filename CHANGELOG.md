@@ -1,6 +1,8 @@
 # Portfolio changelog
 
 ## v1.0.0 release candidate
+- Diagnose Lighthouse robots-txt score loss: Lighthouse special fetch is blocked by page CSP in local CI; project Pages path does not own the origin-root robots.txt.
+- Document production origin-root robots policy requirement; no artificial SEO score override.
 - Verified 40 browser screenshots and permanent screenshot branch.
 - Embedded desktop and mobile previews in both README files.
 - Verified local Lighthouse median scores for both landing pages: performance 100, accessibility 100, best practices 100, SEO 92 (three runs per page).
