@@ -49,7 +49,7 @@ Electrical and Electronics Engineer with an MSc and an academic background in Co
 |---|---|
 | [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Embedded firmware, CAN communication and telemetry |
 | [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | Software studio project |
-| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android contact management |
+| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android study and focus workspace |
 | [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | C++ route planning and algorithms |
 | [Vizorvia](https://github.com/cavusogluercument/vizorvia) | Web application project |
 | [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Mathematical and scientific computing |
