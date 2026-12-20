@@ -56,6 +56,8 @@ Electrical and Electronics Engineer with an MSc and an academic background in Co
 
 ## Project directory
 
+[Browse the complete public repository directory](PROJECTS.md).
+
 | Category | Repositories |
 |---|---|
 | Embedded systems | [CAN Telemetry](https://github.com/cavusogluercument/esp32-can-telemetry-node) |
