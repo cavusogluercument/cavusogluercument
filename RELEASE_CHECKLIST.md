@@ -10,7 +10,9 @@
 - [ ] Inspect actual desktop/mobile captures for clipping, missing images and layout issues.
 - [ ] Verify deployed GitHub Pages URLs, language navigation, theme switch and repository loading.
 - [x] Review Lighthouse SEO audit details: robots-txt was the only scored failure in run 50621524584.
-- [ ] Verify local robots.txt fix and production origin-level robots policy. A project-site robots.txt under /cavusogluercument/ is not authoritative for the domain root.
+- [x] Diagnose Lighthouse robots-txt audit: run 50622066878 reports a CSP violation while Lighthouse attempts its special robots resource fetch.
+- [ ] Verify production robots policy at the origin root. This GitHub Pages project is hosted under /cavusogluercument/; repository robots.txt is not the same as https://cavusogluercument.github.io/robots.txt.
+- [ ] Decide whether to use a custom domain or a user/organization Pages site if a project-specific origin-root robots policy is required.
 - [ ] Verify latest main branch CI results.
 - [ ] Create v1.0.0 tag and GitHub Release after acceptance.
 
