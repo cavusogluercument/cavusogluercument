@@ -40,6 +40,38 @@ for page in pages:
     if page.name.startswith("project-") and not page.name.endswith(".tr.html"):
         if page.with_name(page.stem + ".tr.html") not in pages:
             errors.append(f"{page.name}: missing Turkish counterpart")
+# Verify SEO metadata against the bilingual sitemap.
+import json
+import re
+import xml.etree.ElementTree as ET
+
+BASE = "https://cavusogluercument.github.io/cavusogluercument/"
+NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
+entries = ET.parse(ROOT / "sitemap.xml").getroot().findall("s:url", NS)
+locations = [e.findtext("s:loc", namespaces=NS) for e in entries]
+expected = {BASE + ("" if p.name == "index.html" else p.name) for p in pages}
+if set(locations) != expected or len(locations) != len(expected):
+    errors.append("Sitemap URL coverage or uniqueness mismatch")
+for page in pages:
+    html = page.read_text(encoding="utf-8")
+    canonical = BASE + ("" if page.name == "index.html" else page.name)
+    if f'<link rel="canonical" href="{canonical}">' not in html:
+        errors.append(f"{page.name}: missing or incorrect canonical")
+    stem = page.name.removesuffix(".html").removesuffix(".tr")
+    en = BASE + ("" if stem == "index" else stem + ".html")
+    tr = BASE + stem + ".tr.html"
+    for lang, target in (("en", en), ("tr", tr), ("x-default", en)):
+        if f'<link rel="alternate" hreflang="{lang}" href="{target}">' not in html:
+            errors.append(f"{page.name}: incorrect {lang} alternate")
+    if page.name in ("index.html", "index.tr.html"):
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        try:
+            types = {item["@type"] for block in blocks for item in json.loads(block)["@graph"]}
+            if not {"Person", "WebSite", "ProfilePage"} <= types:
+                errors.append(f"{page.name}: missing profile schema types")
+        except (ValueError, KeyError, TypeError) as exc:
+            errors.append(f"{page.name}: invalid JSON-LD: {exc}")
+
 if errors:
     raise SystemExit("\n".join(errors))
-print(f"Checked local links, fragments, IDs, image alt attributes and project translations in {len(pages)} HTML pages")
+print(f"Checked local links, fragments, IDs, image alt attributes project translations, sitemap, canonical URLs, language alternates and JSON-LD in {len(pages)} HTML pages")
