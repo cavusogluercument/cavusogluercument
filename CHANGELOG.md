@@ -1,5 +1,13 @@
 # Portfolio changelog
 
+## v0.9.17
+- Add Schema.org Person, WebSite and ProfilePage JSON-LD to both landing pages.
+- Add bilingual sitemap for 20 URLs and canonical/hreflang metadata to all 20 pages.
+- Add reciprocal project language navigation and persistent landing-page theme preference.
+- Correct Sarmalix descriptions and project card.
+- Add Lighthouse CI; initial six collections and report upload verified. Numeric scores and later runs pending verification.
+- Search indexing, live browser validation and two project screenshot sets remain pending.
+
 ## v0.9.9 — Release preparation
 - Verify expanded static checks in GitHub Actions run 50619788179.
 - Add Turkish research, résumé, catalog and six project detail pages.
