@@ -19,6 +19,11 @@ jobs:
       - name: Collect reports
         run: |
           python3 -m http.server 8765 --bind 127.0.0.1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8765/robots.txt; then break; fi
+            sleep 1
+          done
+          curl -fsS -D - http://127.0.0.1:8765/robots.txt
           lhci collect --url=http://127.0.0.1:8765/index.html --url=http://127.0.0.1:8765/index.tr.html --numberOfRuns=3
       - name: Summarize measured scores
         run: |
@@ -47,6 +52,7 @@ jobs:
                           findings[ref["id"]] = audit
               for key, audit in sorted(findings.items()):
                   lines.append("- " + key + ": " + audit.get("title", key) + " (score " + str(audit["score"]) + ")")
+                  lines.append("  - Details: " + json.dumps({k: audit.get(k) for k in ("displayValue", "errorMessage", "explanation", "details")}, ensure_ascii=False))
               if not findings:
                   lines.append("- No scored SEO failures.")
           summary = "\n".join(lines)
