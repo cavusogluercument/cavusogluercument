@@ -1,5 +1,9 @@
 # Portfolio changelog
 
+## v0.9.1
+- Complete security policy rollout across eleven HTML pages.
+- Browser and deployment verification pending.
+
 ## v0.8.0
 - Add live public GitHub repository catalog to both landing pages, with API error fallback.
 
