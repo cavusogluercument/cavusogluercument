@@ -36,6 +36,19 @@ jobs:
               scores = [round(100 * statistics.median(r["categories"][k]["score"] for r in reports)) for k in keys]
               lines.append("| " + url + " | " + str(len(reports)) + " | " + " | ".join(map(str, scores)) + " |")
           assert len(groups) == 2 and all(len(r) == 3 for r in groups.values())
+          lines.extend(["", "### SEO findings", ""])
+          for url, reports in sorted(groups.items()):
+              lines.append("**" + url + "**")
+              findings = {}
+              for report in reports:
+                  for ref in report["categories"]["seo"]["auditRefs"]:
+                      audit = report["audits"][ref["id"]]
+                      if audit.get("score") is not None and audit["score"] < 1:
+                          findings[ref["id"]] = audit
+              for key, audit in sorted(findings.items()):
+                  lines.append("- " + key + ": " + audit.get("title", key) + " (score " + str(audit["score"]) + ")")
+              if not findings:
+                  lines.append("- No scored SEO failures.")
           summary = "\n".join(lines)
           print(summary)
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as out:
