@@ -65,3 +65,14 @@ Başarılı çalıştırmalarda Lighthouse raporları ve gerçek masaüstü/mobi
 | [![Desktop portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png) | [![Mobile portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png) |
 
 [40 görselin tamamı](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
+
+## Doğrulanmış Lighthouse sonuçları
+
+| Kategori | EN | TR |
+|---|---:|---:|
+| Performans | 100 | 100 |
+| Erişilebilirlik | 100 | 100 |
+| En iyi uygulamalar | 100 | 100 |
+| SEO | 92 | 92 |
+
+Yerel CI sunucusunda her sayfa için üç ölçümün medyanı. [Test raporu](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102946)
