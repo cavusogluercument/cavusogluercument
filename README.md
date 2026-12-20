@@ -1,265 +1,70 @@
-
 <h1 align="center">Ercüment Çavuşoğlu</h1>
+<p align="center"><strong>Electrical & Electronics Engineer | MSc</strong></p>
+<p align="center">Artificial Intelligence · Embedded Systems · Software Engineering · R&D</p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1728,100:1677b8&amp;height=100&amp;section=header" alt="Engineering portfolio banner"/></p>
+<p align="center"><a href="https://www.linkedin.com/in/cavusogluercument/">LinkedIn</a> · <a href="mailto:cavusogludeveloper@gmail.com">Email</a> · <a href="https://github.com/cavusogluercument?tab=repositories">Repositories</a></p>
 
-<h3 align="center">
-Electrical & Electronics Engineer | MSc
-</h3>
+## About me
 
-<p align="center">
-Artificial Intelligence • Embedded Systems • Software Engineering • Research & Development
-</p>
+Electrical and Electronics Engineer with an MSc and an academic background in Computer Programming. My work combines scientific computing, intelligent systems, embedded software and application development. I am interested in reliable hardware–software integration, reproducible research and practical engineering solutions.
 
-<p align="center">
-  <a href="https://github.com/cavusogluercument">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Electrical+%26+Electronics+Engineer;Artificial+Intelligence+%26+Machine+Learning;Embedded+Systems+%26+Robotics;Software+Engineering+%26+Development;Engineering+Research+%26+Innovation" alt="Typing SVG"/>
-  </a>
-</p>
+## Education & research
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cavusogluercument/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:cavusogludeveloper@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/cavusogluercument">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## About Me
-
-I am an Electrical and Electronics Engineer with a Master's degree in Electrical and Electronics Engineering and an additional academic background in Computer Programming.
-
-My interests focus on the intersection of artificial intelligence, embedded systems, software engineering, electronics, and scientific research.
-
-I am passionate about developing reliable engineering solutions, applying computational methods to real-world problems, and integrating hardware and software technologies.
-
-- Artificial Intelligence and Machine Learning
-- Embedded Systems and Microcontrollers
-- Robotics and Autonomous Systems
-- Software Engineering and Algorithm Development
-- Signal and Image Processing
-- Control Systems and Automation
-- Power Electronics and Energy Systems
-- Scientific Research and Engineering Simulation
-
----
-
-## Education
-
-| Degree | Field |
+| Qualification | Field |
 |---|---|
-| Master of Science (MSc) | Electrical and Electronics Engineering |
-| Bachelor of Science (BSc) | Electrical and Electronics Engineering |
-| Associate Degree | Computer Programming |
+| MSc — Giresun University | Electrical and Electronics Engineering (GPA: 3.75/4.00) |
+| BSc | Electrical and Electronics Engineering |
+| Associate degree | Computer Programming |
 
-**Master's University:** Giresun University
+**Master's research:** Machine learning prediction of nuclear reaction cross sections using regression, scientific data analysis and computational modeling.
 
-**Master's GPA:** 3.75 / 4.00
+**Engineering research interests:** Active battery balancing (EQUAL-GATE), renewable energy, control systems, robotics and signal processing.
 
----
+## Technical toolkit
 
-## Research & Academic Studies
+| Domain | Technologies |
+|---|---|
+| Programming | Python, C, C++, C#, JavaScript, SQL |
+| AI & scientific computing | PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, NumPy, pandas |
+| Embedded systems | ESP32, STM32, ARM Cortex-M, Arduino, CAN, FreeRTOS |
+| Engineering | MATLAB, Simulink, Simscape, Altium Designer, KiCad |
+| Web & databases | React, Django, Node.js, HTML, CSS, PostgreSQL, MySQL |
+| Development | Git, Linux, GitHub Actions, GCC, GNU Make, Docker |
 
-### Master's Thesis
+<p align="center"><img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,matlab,pytorch,tensorflow,opencv,arduino,react,django,nodejs,postgres,git,linux,docker&amp;perline=9" alt="Technology stack"/></p>
 
-**Machine Learning Predictions of Cross Sections for the Production of Tungsten-183 and Chromium-52 Isotopes via (n,2n) Reactions**
+## Featured public projects
 
-Research areas:
+| Project | Focus |
+|---|---|
+| [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Embedded firmware, CAN communication and telemetry |
+| [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | Software studio project |
+| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android contact management |
+| [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | C++ route planning and algorithms |
+| [Vizorvia](https://github.com/cavusogluercument/vizorvia) | Web application project |
+| [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Mathematical and scientific computing |
 
-- Machine Learning
-- Nuclear Reaction Cross-Section Prediction
-- Scientific Data Analysis
-- Computational Modeling
-- Regression Algorithms
-- Model Training and Evaluation
-- Python-Based Scientific Computing
+## Project directory
 
----
+| Category | Repositories |
+|---|---|
+| Embedded systems | [CAN Telemetry](https://github.com/cavusogluercument/esp32-can-telemetry-node) |
+| Algorithms & C++ | [Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) · [Stack Editor](https://github.com/cavusogluercument/cpp-stack-text-editor) · [Matrix Encoder](https://github.com/cavusogluercument/cpp-matrix-text-encoder) · [Divisible Sum Pairs](https://github.com/cavusogluercument/cpp-divisible-sum-pairs) |
+| Full-stack & web | [E-Commerce](https://github.com/cavusogluercument/e-commercesitedesign) · [Stock Management](https://github.com/cavusogluercument/djangostockapplication) · [Software Company](https://github.com/cavusogluercument/software_company_project) · [Django Blog](https://github.com/cavusogluercument/djangoblogapplication) |
+| Applications | [Sarmalix](https://github.com/cavusogluercument/sarmalix) · [Bilvion Focus](https://github.com/cavusogluercument/bilvion-focus) · [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) |
+| Learning resources | [Python](https://github.com/cavusogluercument/pythonnotes) · [Python OOP](https://github.com/cavusogluercument/pythonoopnote) · [HTML](https://github.com/cavusogluercument/htmlnotes) |
 
-## Technical Skills
+## GitHub activity
 
-### Programming Languages
+<p align="center"><img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cavusogluercument&amp;theme=github_dark" alt="Contribution overview"/></p>
+<p align="center"><img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cavusogluercument&amp;theme=github_dark" alt="GitHub statistics"/> <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cavusogluercument&amp;theme=github_dark" alt="Repository languages"/></p>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,matlab" />
-</p>
+## Professional interests
 
-### Artificial Intelligence & Data Science
+AI and ML engineering · Embedded software · Robotics · Research and development · Industrial automation · Software engineering
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" />
-</p>
-
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Object Detection
-- YOLO
-- NumPy
-- Pandas
-- Matplotlib
-- Scientific Computing
-- Data Analysis
-
-### Embedded Systems & Electronics
-
-<p>
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
-</p>
-
-- STM32
-- ARM Cortex-M
-- Arduino
-- ESP32 / ESP8266
-- Embedded C / C++
-- Microcontroller Programming
-- Sensor Integration
-- Hardware-Software Integration
-- PCB Design
-
-### Engineering & Simulation
-
-<p>
-  <img src="https://skillicons.dev/icons?i=matlab" />
-</p>
-
-- MATLAB
-- Simulink
-- Simscape Electrical
-- Altium Designer
-- KiCad
-- Proteus
-- Multisim
-- AutoCAD Electrical
-- Control Systems
-- Power Electronics
-
-### Web & Software Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,django,nodejs" />
-</p>
-
-### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
-
-- SQL
-- Relational Database Management
-
-### Development Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,vscode,visualstudio,postman" />
-</p>
-
-- Git and Version Control
-- GNU Make
-- GCC / G++
-- Continuous Integration
-- Automated Functional Testing
-- Cross-Platform Development
-- Software Debugging
+Open to engineering opportunities and research collaborations. Connect via [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) or [email](mailto:cavusogludeveloper@gmail.com).
 
 ---
 
-## Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| EQUAL-GATE | Active battery balancing research and simulation | MATLAB, Simulink, Simscape |
-| Nuclear Cross-Section Prediction | Machine learning-based scientific prediction | Python, Machine Learning |
-| Agricultural UGV | Unmanned ground vehicle development | STM32, Arduino, Embedded Systems |
-| Solar Tracking System | Solar energy tracking and control | Electronics, Control Systems |
-| [C++ Stack-Based Text Editor](https://github.com/cavusogluercument/cpp-stack-text-editor) | Command-line text editor with stack-based undo operations | C++17, Stack, GNU Make |
-| [C++ Matrix-Based Text Encoder](https://github.com/cavusogluercument/cpp-matrix-text-encoder) | Matrix-based text transformation and file processing | C++17, Algorithms, Matrix |
-| [C++ Divisible Sum Pairs](https://github.com/cavusogluercument/cpp-divisible-sum-pairs) | Index-pair identification using modular arithmetic | C++17, Algorithms, Pointers |
-
----
-
-## Engineering & Research Interests
-
-- Artificial Intelligence and Intelligent Systems
-- Embedded Software Development
-- Autonomous Robotics
-- Computer Vision and Image Processing
-- Digital Signal Processing
-- Battery Management Systems
-- Active Cell Balancing
-- Renewable Energy Systems
-- Control Engineering
-- Scientific Computing
-- Engineering Optimization
-- Hardware and Software Co-Design
-
----
-
-
-## GitHub Statistics
-
-<p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cavusogluercument&theme=github_dark" alt="GitHub Profile Details"/>
-</p>
-
-<p align="center">
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cavusogluercument&theme=github_dark" alt="GitHub Statistics"/>
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cavusogluercument&theme=github_dark" alt="Repositories per Language"/>
-</p>
-
-<p align="center">
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=cavusogluercument&theme=github_dark" alt="Most Committed Languages"/>
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=cavusogluercument&theme=github_dark&utcOffset=3" alt="Productive Time"/>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=cavusogluercument&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-
-
-## Professional Interests
-
-I am interested in professional opportunities and research collaborations in:
-
-- Artificial Intelligence Engineering
-- Machine Learning Engineering
-- Embedded Software Engineering
-- Research and Development Engineering
-- Robotics and Autonomous Systems
-- Electrical and Electronics Engineering
-- Software Engineering
-- Industrial Automation
-
----
-
-## Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/cavusogluercument/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:cavusogludeveloper@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/cavusogluercument">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>Engineering solutions through research, innovation, and technology.</i>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=cavusogluercument&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+<p align="center"><em>Engineering solutions through research, innovation and technology.</em></p>
