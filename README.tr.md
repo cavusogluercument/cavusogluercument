@@ -76,3 +76,14 @@ Başarılı çalıştırmalarda Lighthouse raporları ve gerçek masaüstü/mobi
 | SEO | 92 | 92 |
 
 Yerel CI sunucusunda her sayfa için üç ölçümün medyanı. [Test raporu](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102946)
+
+## Güncel Lighthouse doğrulaması — 20 Aralık 2026
+
+| Kategori | Türkçe ana sayfa | İngilizce ana sayfa |
+|---|---:|---:|
+| Performans | 100 | 100 |
+| Erişilebilirlik | 100 | 100 |
+| En iyi uygulamalar | 100 | 100 |
+| SEO | 100 | 100 |
+
+Her sayfa için üç çalıştırmanın medyanı. [Lighthouse raporu](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50625267147)
