@@ -1,0 +1,56 @@
+name: UI regression
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'assets/**'
+      - '.github/workflows/ui-regression.yml'
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Check desktop and mobile layout
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const fs=require('node:fs');
+          (async()=>{
+            const browser=await chromium.launch();
+            const pages=fs.readdirSync('.').filter(p=>p.endsWith('.html')).sort();
+            const errors=[];
+            for(const [device,viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]){
+              const page=await browser.newPage({viewport});
+              page.on('pageerror',e=>errors.push(device+' JS '+e.message));
+              for(const file of pages){
+                const response=await page.goto('http://127.0.0.1:8765/'+file,{waitUntil:'networkidle'});
+                if(!response||!response.ok()) errors.push(file+' failed HTTP on '+device);
+                const result=await page.evaluate(()=>({
+                  title:document.title,
+                  width:document.documentElement.scrollWidth,
+                  viewport:document.documentElement.clientWidth,
+                  body:document.body.innerText.trim().length
+                }));
+                if(!result.title) errors.push(file+' missing title');
+                if(!result.body) errors.push(file+' empty body');
+                if(result.width>result.viewport+2) errors.push(file+' horizontal overflow on '+device+': '+result.width+'>'+result.viewport);
+                console.log('PASS '+device+' '+file+' '+JSON.stringify(result));
+              }
+              await page.close();
+            }
+            await browser.close();
+            if(errors.length){console.error(errors.join('\n'));process.exit(1);}
+            console.log('All '+pages.length+' pages passed desktop/mobile browser checks.');
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
