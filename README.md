@@ -96,3 +96,11 @@ Open to engineering opportunities and research collaborations. Connect via [Link
 After successful runs, download Lighthouse reports and real desktop/mobile browser captures from the corresponding Actions run's Artifacts section. Captures show portfolio pages, not the underlying applications. Artifacts are retained for 14 days.
 
 [First verified screenshot run — 40 PNG files](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50620936419)
+
+## Real portfolio screenshots
+
+| Desktop | Mobile |
+|---|---|
+| [![Desktop portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png) | [![Mobile portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png) |
+
+[Browse all 40 captures](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
