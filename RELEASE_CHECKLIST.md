@@ -10,7 +10,7 @@
 - [ ] Inspect actual desktop/mobile captures for clipping, missing images and layout issues.
 - [x] Verify deployed GitHub Pages HTML URLs: all 20 returned HTTP 200 and valid HTML in live smoke test 50625819444.
 - [ ] Manually inspect language navigation, theme switch and GitHub API-dependent widgets in a real browser.
-- [ ] Pass automated Playwright desktop/mobile regression checks for all 20 pages (titles, body content, JavaScript errors and horizontal overflow).
+- [x] Pass automated Playwright desktop/mobile regression checks for all 20 pages (titles, body content, JavaScript errors and horizontal overflow); run 50626359931 passed all 20 pages after fixing 4px overflow on both landing pages.
 - [x] Review Lighthouse SEO audit details: robots-txt was the only scored failure in run 50621524584.
 - [x] Diagnose Lighthouse robots-txt audit: run 50622066878 reports a CSP violation while Lighthouse attempts its special robots resource fetch.
 - [ ] Verify production robots policy at the origin root. This GitHub Pages project is hosted under /cavusogluercument/; repository robots.txt is not the same as https://cavusogluercument.github.io/robots.txt.
