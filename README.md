@@ -115,3 +115,14 @@ After successful runs, download Lighthouse reports and real desktop/mobile brows
 | SEO | 92 | 92 |
 
 Median of three runs per page on the local CI server. [Audit report](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102946)
+
+## Latest Lighthouse verification — 20 December 2026
+
+| Category | English landing page | Turkish landing page |
+|---|---:|---:|
+| Performance | 100 | 100 |
+| Accessibility | 100 | 100 |
+| Best practices | 100 | 100 |
+| SEO | 100 | 100 |
+
+Median of three runs per page. [Lighthouse report](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50625267147)
