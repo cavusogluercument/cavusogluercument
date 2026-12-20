@@ -87,4 +87,4 @@ Open to engineering opportunities and research collaborations. Connect via [Link
 
 [![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
 
-GitHub Pages deployment is not yet verified.
+**[Visit portfolio](https://cavusogluercument.github.io/cavusogluercument/)** — GitHub Pages enabled; live browser verification pending.
