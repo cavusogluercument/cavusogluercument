@@ -48,4 +48,4 @@ Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, Py
 
 [![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
 
-GitHub Pages yayını henüz doğrulanmadı.
+**[Portföy sitesini aç](https://cavusogluercument.github.io/cavusogluercument/index.tr.html)** — GitHub Pages etkin; canlı tarayıcı doğrulaması bekliyor.
