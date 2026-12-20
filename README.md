@@ -36,6 +36,15 @@ Electrical and Electronics Engineer with an MSc and an academic background in Co
 
 ## Featured public projects
 
+<p align="center">
+<a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img width="48%" src="assets/projects/esp32-can-telemetry-node.svg" alt="ESP32 CAN Telemetry"/></a>
+<a href="https://github.com/cavusogluercument/ziganoryx-studio"><img width="48%" src="assets/projects/ziganoryx-studio.svg" alt="Ziganoryx Studio"/></a>
+<a href="https://github.com/cavusogluercument/sarmalix"><img width="48%" src="assets/projects/sarmalix.svg" alt="Sarmalix"/></a>
+<a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img width="48%" src="assets/projects/mini-ada-route-planner.svg" alt="Mini Ada Route Planner"/></a>
+<a href="https://github.com/cavusogluercument/vizorvia"><img width="48%" src="assets/projects/vizorvia.svg" alt="Vizorvia"/></a>
+<a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img width="48%" src="assets/projects/pythoncalculationapplication.svg" alt="Python Calculation"/></a>
+</p>
+
 | Project | Focus |
 |---|---|
 | [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Embedded firmware, CAN communication and telemetry |
