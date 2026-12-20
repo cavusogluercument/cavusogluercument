@@ -1,5 +1,12 @@
 # Portfolio changelog
 
+## v0.9.9 — Release preparation
+- Verify expanded static checks in GitHub Actions run 50619788179.
+- Add Turkish research, résumé, catalog and six project detail pages.
+- Add portfolio URLs and CI badges to both profile READMEs.
+- GitHub Pages enabled according to owner-provided settings screenshot.
+- Live browser checks, performance measurements and two project screenshot sets remain pending.
+
 ## v0.9.1
 - Complete security policy rollout across eleven HTML pages.
 - Browser and deployment verification pending.
