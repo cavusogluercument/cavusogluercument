@@ -104,3 +104,14 @@ After successful runs, download Lighthouse reports and real desktop/mobile brows
 | [![Desktop portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png) | [![Mobile portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png) |
 
 [Browse all 40 captures](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
+
+## Verified Lighthouse results
+
+| Category | EN | TR |
+|---|---:|---:|
+| Performance | 100 | 100 |
+| Accessibility | 100 | 100 |
+| Best practices | 100 | 100 |
+| SEO | 92 | 92 |
+
+Median of three runs per page on the local CI server. [Audit report](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102946)
