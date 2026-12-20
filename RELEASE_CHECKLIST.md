@@ -9,7 +9,8 @@
 ## Before stable release
 - [ ] Inspect actual desktop/mobile captures for clipping, missing images and layout issues.
 - [ ] Verify deployed GitHub Pages URLs, language navigation, theme switch and repository loading.
-- [ ] Review Lighthouse SEO audit details; document any remaining issues.
+- [x] Review Lighthouse SEO audit details: robots-txt was the only scored failure in run 50621524584.
+- [ ] Verify local robots.txt fix and production origin-level robots policy. A project-site robots.txt under /cavusogluercument/ is not authoritative for the domain root.
 - [ ] Verify latest main branch CI results.
 - [ ] Create v1.0.0 tag and GitHub Release after acceptance.
 
