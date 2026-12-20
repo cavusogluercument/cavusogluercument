@@ -41,3 +41,11 @@ Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, Py
 ## İletişim
 
 [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [E-posta](mailto:cavusogludeveloper@gmail.com) · [Tüm depolar](https://github.com/cavusogluercument?tab=repositories)
+
+## Kişisel portföy sitesi
+
+[Site kaynak kodu](index.tr.html) · [Özgeçmiş](resume.html) · [Araştırmalar](research.html) · [Proje kataloğu](PROJECTS.md)
+
+[![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
+
+GitHub Pages yayını henüz doğrulanmadı.
