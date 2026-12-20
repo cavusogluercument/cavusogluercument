@@ -8,7 +8,7 @@ on:
       - 'assets/**'
       - '.github/workflows/portfolio-screenshots.yml'
 permissions:
-  contents: read
+  contents: write
 jobs:
   screenshots:
     runs-on: ubuntu-24.04
@@ -48,6 +48,25 @@ jobs:
             } finally { await browser.close(); }
           })().catch(e=>{console.error(e);process.exitCode=1;});
           JS
+      - name: Publish screenshots to dedicated branch
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin refs/heads/portfolio-screenshots:refs/remotes/origin/portfolio-screenshots || true
+          if git show-ref --verify --quiet refs/remotes/origin/portfolio-screenshots; then
+            git worktree add --detach /tmp/portfolio-captures origin/portfolio-screenshots
+          else
+            git worktree add --detach /tmp/portfolio-captures HEAD
+            git -C /tmp/portfolio-captures switch --orphan portfolio-screenshots
+          fi
+          mkdir -p /tmp/portfolio-captures/screenshots
+          cp screenshots/*.png /tmp/portfolio-captures/screenshots/
+          git -C /tmp/portfolio-captures add screenshots
+          if ! git -C /tmp/portfolio-captures diff --cached --quiet; then
+            git -C /tmp/portfolio-captures commit -m "Refresh portfolio browser captures"
+            git -C /tmp/portfolio-captures push origin HEAD:refs/heads/portfolio-screenshots
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: portfolio-screenshots
