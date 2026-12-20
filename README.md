@@ -1,7 +1,8 @@
 <h1 align="center">Ercüment Çavuşoğlu</h1>
 <p align="center"><strong>Electrical & Electronics Engineer | MSc</strong></p>
 <p align="center">Artificial Intelligence · Embedded Systems · Software Engineering · R&D</p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1728,100:1677b8&amp;height=100&amp;section=header" alt="Engineering portfolio banner"/></p>
+<p align="center"><img src="assets/engineering-banner.svg" alt="Engineering portfolio banner" width="100%"/></p>
+<p align="center">English · <a href="README.tr.md">Türkçe</a></p>
 <p align="center"><a href="https://www.linkedin.com/in/cavusogluercument/">LinkedIn</a> · <a href="mailto:cavusogludeveloper@gmail.com">Email</a> · <a href="https://github.com/cavusogluercument?tab=repositories">Repositories</a></p>
 
 ## About me
