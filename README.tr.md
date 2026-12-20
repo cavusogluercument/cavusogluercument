@@ -33,7 +33,7 @@ Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, Py
 |---|---|
 | [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Gömülü yazılım, CAN haberleşmesi ve telemetri |
 | [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | Yazılım stüdyosu projesi |
-| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android kişi yönetimi |
+| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android ders çalışma ve odaklanma uygulaması |
 | [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | C++ rota planlama ve algoritmalar |
 | [Vizorvia](https://github.com/cavusogluercument/vizorvia) | Web uygulaması |
 | [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Matematiksel ve bilimsel hesaplama |
