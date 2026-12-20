@@ -88,3 +88,9 @@ Open to engineering opportunities and research collaborations. Connect via [Link
 [![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
 
 **[Visit portfolio](https://cavusogluercument.github.io/cavusogluercument/)** — GitHub Pages enabled; live browser verification pending.
+
+## Automated quality and screenshot reports
+
+[![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) [![Lighthouse audit](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml) [![Portfolio screenshots](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml)
+
+After successful runs, download Lighthouse reports and real desktop/mobile browser captures from the corresponding Actions run's Artifacts section. Captures show portfolio pages, not the underlying applications. Artifacts are retained for 14 days.
