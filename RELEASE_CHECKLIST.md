@@ -17,7 +17,8 @@
 - [ ] Decide whether to use a custom domain or a user/organization Pages site if a project-specific origin-root robots policy is required.
 - [x] Verify latest main branch CI results: portfolio checks, Lighthouse audit and screenshot capture all succeeded for commit bf196d750ba374713f94cfd9364f6b9bcefcb666 (runs 50625267120, 50625267147, 50625267293).
 - [ ] Re-run CI after README score updates.
-- [ ] Create v1.0.0 tag and GitHub Release after acceptance.
+- [x] Add automated GitHub Release workflow for v*.*.* tags; it verifies the tagged commit is on main and publishes generated release notes.
+- [ ] Create v1.0.0 tag and GitHub Release after final manual acceptance.
 
 ## Reproduce
 Run `python3 scripts/check_site.py` from the repository root.
