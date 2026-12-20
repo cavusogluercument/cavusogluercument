@@ -57,3 +57,11 @@ Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, Py
 Başarılı çalıştırmalarda Lighthouse raporları ve gerçek masaüstü/mobil tarayıcı görüntüleri ilgili Actions çalıştırmasının Artifacts bölümünden indirilebilir. Görseller portföy sayfalarını gösterir, kaynak uygulamaları değil. Raporlar 14 gün saklanır.
 
 [Doğrulanmış ilk ekran görüntüsü çalıştırması — 40 PNG](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50620936419)
+
+## Gerçek portföy ekran görüntüleri
+
+| Masaüstü | Mobil |
+|---|---|
+| [![Desktop portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png) | [![Mobile portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png) |
+
+[40 görselin tamamı](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
