@@ -80,3 +80,11 @@ Open to engineering opportunities and research collaborations. Connect via [Link
 ---
 
 <p align="center"><em>Engineering solutions through research, innovation and technology.</em></p>
+
+## Personal portfolio website
+
+[Website source](index.html) · [Résumé](resume.html) · [Research](research.html) · [Project catalog](PROJECTS.md)
+
+[![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
+
+GitHub Pages deployment is not yet verified.
