@@ -1,5 +1,12 @@
 # Portfolio changelog
 
+## v1.0.0 release candidate
+- Verified 40 browser screenshots and permanent screenshot branch.
+- Embedded desktop and mobile previews in both README files.
+- Verified local Lighthouse median scores for both landing pages: performance 100, accessibility 100, best practices 100, SEO 92 (three runs per page).
+- Official release tag, live-site verification and visual inspection remain pending.
+
+
 ## v0.9.17
 - Add Schema.org Person, WebSite and ProfilePage JSON-LD to both landing pages.
 - Add bilingual sitemap for 20 URLs and canonical/hreflang metadata to all 20 pages.
