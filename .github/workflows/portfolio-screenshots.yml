@@ -1,0 +1,56 @@
+name: Portfolio screenshots
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - 'assets/**'
+      - '.github/workflows/portfolio-screenshots.yml'
+permissions:
+  contents: read
+jobs:
+  screenshots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - run: npm install --no-save --package-lock=false playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - name: Capture rendered pages
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          mkdir -p screenshots
+          node <<'JS'
+          const { chromium } = require('playwright');
+          const fs = require('node:fs');
+          (async () => {
+            const browser = await chromium.launch();
+            try {
+              const pages = fs.readdirSync('.').filter(p => p.endsWith('.html')).sort();
+              for (const [name, viewport] of [['desktop',{width:1440,height:900}],['mobile',{width:390,height:844}]]) {
+                const page = await browser.newPage({viewport, deviceScaleFactor:1});
+                for (const file of pages) {
+                  const response = await page.goto('http://127.0.0.1:8765/'+file, {waitUntil:'load'});
+                  if (!response || !response.ok()) throw new Error('Failed: '+file);
+                  await page.evaluate(async () => { await document.fonts.ready; for(const img of document.images) img.loading='eager'; await Promise.all(Array.from(document.images, img=>img.decode().catch(()=>{}))); });
+                  await page.screenshot({path:'screenshots/'+file.replace('.html','')+'-'+name+'.png',fullPage:true});
+                }
+                await page.close();
+              }
+            } finally { await browser.close(); }
+          })().catch(e=>{console.error(e);process.exitCode=1;});
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-screenshots
+          path: screenshots/
+          if-no-files-found: error
+          retention-days: 14
