@@ -1,5 +1,8 @@
 # Portfolio changelog
 
+## v0.6.0
+- Add six individual project overview pages and navigation links.
+
 ## v0.5.0
 - Add local HTML asset and navigation link validation.
 - Add GitHub Actions workflow for push and pull request checks.
