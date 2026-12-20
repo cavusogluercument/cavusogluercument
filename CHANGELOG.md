@@ -1,0 +1,19 @@
+# Portfolio changelog
+
+## v0.5.0
+- Add local HTML asset and navigation link validation.
+- Add GitHub Actions workflow for push and pull request checks.
+
+## v0.4.0
+- Add research, résumé and project detail pages.
+
+## v0.3.0
+- Add Turkish landing page and light/dark theme switch.
+
+## v0.2.0
+- Add metadata, favicon, keyboard navigation and print styles.
+
+## v0.1.0
+- Add responsive portfolio landing page and project filtering.
+
+Versions are development milestones, not published GitHub releases.
