@@ -13,7 +13,8 @@
 - [x] Diagnose Lighthouse robots-txt audit: run 50622066878 reports a CSP violation while Lighthouse attempts its special robots resource fetch.
 - [ ] Verify production robots policy at the origin root. This GitHub Pages project is hosted under /cavusogluercument/; repository robots.txt is not the same as https://cavusogluercument.github.io/robots.txt.
 - [ ] Decide whether to use a custom domain or a user/organization Pages site if a project-specific origin-root robots policy is required.
-- [ ] Verify latest main branch CI results.
+- [x] Verify latest main branch CI results: portfolio checks, Lighthouse audit and screenshot capture all succeeded for commit bf196d750ba374713f94cfd9364f6b9bcefcb666 (runs 50625267120, 50625267147, 50625267293).
+- [ ] Re-run CI after README score updates.
 - [ ] Create v1.0.0 tag and GitHub Release after acceptance.
 
 ## Reproduce
