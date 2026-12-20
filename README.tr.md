@@ -55,3 +55,5 @@ Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, Py
 [![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) [![Lighthouse audit](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml) [![Portfolio screenshots](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml)
 
 Başarılı çalıştırmalarda Lighthouse raporları ve gerçek masaüstü/mobil tarayıcı görüntüleri ilgili Actions çalıştırmasının Artifacts bölümünden indirilebilir. Görseller portföy sayfalarını gösterir, kaynak uygulamaları değil. Raporlar 14 gün saklanır.
+
+[Doğrulanmış ilk ekran görüntüsü çalıştırması — 40 PNG](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50620936419)
