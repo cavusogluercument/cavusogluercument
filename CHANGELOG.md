@@ -1,5 +1,11 @@
 # Portfolio changelog
 
+## v0.8.0
+- Add live public GitHub repository catalog to both landing pages, with API error fallback.
+
+## v0.7.0
+- Integrate eight existing application captures from four source repositories.
+
 ## v0.6.0
 - Add six individual project overview pages and navigation links.
 
