@@ -44,7 +44,7 @@ Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, Py
 
 ## Kişisel portföy sitesi
 
-[Site kaynak kodu](index.tr.html) · [Özgeçmiş](resume.html) · [Araştırmalar](research.html) · [Proje kataloğu](PROJECTS.md)
+[Site kaynak kodu](index.tr.html) · [Özgeçmiş](resume.tr.html) · [Araştırmalar](research.html) · [Proje kataloğu](PROJECTS.md)
 
 [![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
 
