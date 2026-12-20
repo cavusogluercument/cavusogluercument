@@ -1,0 +1,22 @@
+# v1.0.0 release acceptance checklist
+
+## Verified evidence
+- [x] 20 bilingual HTML pages: local link, fragment, ID, alt, sitemap, canonical, hreflang and basic JSON-LD checks passed ([CI](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621103005)).
+- [x] 40 Chromium desktop/mobile screenshots generated and published to the dedicated branch ([CI](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102957)).
+- [x] Local Lighthouse medians for both landing pages: performance 100, accessibility 100, best practices 100, SEO 92; three runs each ([CI](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102946)).
+- [x] Bilingual README previews and audit documentation added.
+
+## Before stable release
+- [ ] Inspect actual desktop/mobile captures for clipping, missing images and layout issues.
+- [ ] Verify deployed GitHub Pages URLs, language navigation, theme switch and repository loading.
+- [ ] Review Lighthouse SEO audit details; document any remaining issues.
+- [ ] Verify latest main branch CI results.
+- [ ] Create v1.0.0 tag and GitHub Release after acceptance.
+
+## Reproduce
+Run `python3 scripts/check_site.py` from the repository root.
+Run Lighthouse audit and Portfolio screenshots from GitHub Actions using workflow_dispatch.
+Review the artifacts and the persistent portfolio-screenshots branch.
+
+## Scope
+Local CI results do not establish production uptime, search indexing or complete accessibility compliance. Portfolio screenshots are not screenshots of the underlying applications. No stable release is claimed until the tag and release exist.
