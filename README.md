@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Ercüment Çavuşoğlu" width="100%">
+<img src="assets/circuit.svg" alt="Ercüment Çavuşoğlu" width="100%">
 
 [Portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Projects](PROJECTS.md) · [Research](https://cavusogluercument.github.io/cavusogluercument/research.html) · [Résumé](https://cavusogluercument.github.io/cavusogluercument/resume.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com) · [Türkçe](README.tr.md)
 
@@ -16,6 +16,12 @@ class Ercument:
     toolbox  = ["Python", "PyTorch", "scikit-learn", "OpenCV", "SQL"]
 ```
 
+### ⚛️ Thesis: machine learning meets the nucleus
+
+> **Question:** Can machine learning predict nuclear reaction cross sections?
+>
+> **Method:** Scientific data preprocessing → regression models → evaluation with R², RMSE, MAE, MSE
+
 ### 🔁 How I work, end to end
 
 ```mermaid
@@ -28,22 +34,13 @@ I hold an MSc in Electrical and Electronics Engineering from Giresun University.
 ### 🔬 Selected work
 
 <p align="center">
-  <a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img src="assets/projects/esp32-can-telemetry-node.svg" width="48%" alt="esp32 can telemetry node project card"></a>
-  <a href="https://github.com/cavusogluercument/sarmalix"><img src="assets/projects/sarmalix.svg" width="48%" alt="sarmalix project card"></a>
-  <a href="https://github.com/cavusogluercument/ziganoryx-studio"><img src="assets/projects/ziganoryx-studio.svg" width="48%" alt="ziganoryx studio project card"></a>
-  <a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img src="assets/projects/mini-ada-route-planner.svg" width="48%" alt="mini ada route planner project card"></a>
-  <a href="https://github.com/cavusogluercument/vizorvia"><img src="assets/projects/vizorvia.svg" width="48%" alt="vizorvia project card"></a>
-  <a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img src="assets/projects/pythoncalculationapplication.svg" width="48%" alt="pythoncalculationapplication project card"></a>
+  <a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img src="assets/cards/esp32-can-telemetry-node.svg" width="48%" alt="CAN Telemetry: Embedded telemetry"></a>
+  <a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img src="assets/cards/mini-ada-route-planner.svg" width="48%" alt="Route Planner: Route planning"></a>
+  <a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img src="assets/cards/pythoncalculationapplication.svg" width="48%" alt="Calculation App: Scientific calculation"></a>
+  <a href="https://github.com/cavusogluercument/sarmalix"><img src="assets/cards/sarmalix.svg" width="48%" alt="Sarmalix: Study and focus"></a>
+  <a href="https://github.com/cavusogluercument/ziganoryx-studio"><img src="assets/cards/ziganoryx-studio.svg" width="48%" alt="Ziganoryx Studio: Building applications"></a>
+  <a href="https://github.com/cavusogluercument/vizorvia"><img src="assets/cards/vizorvia.svg" width="48%" alt="Vizorvia: Web application"></a>
 </p>
-
-| Project | The idea |
-|:---|:---|
-| [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Capture and communicate embedded telemetry over CAN. |
-| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | An Android workspace for studying and staying focused. |
-| [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | A software studio project for building applications. |
-| [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | Explore route planning with C++ algorithms. |
-| [Vizorvia](https://github.com/cavusogluercument/vizorvia) | A web application project. |
-| [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Mathematical and scientific calculations in Python. |
 
 [Explore all public projects →](PROJECTS.md)
 

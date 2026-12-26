@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" role="img" aria-label="Ziganoryx Studio">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.s{fill:none;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 186;animation:run 2.6s linear infinite}
+.n{animation:blink 2.6s ease-in-out infinite}
+@keyframes run{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+@keyframes blink{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.s,.n{animation:none}}</style>
+<rect width="400" height="170" rx="18" fill="#07110f"/><rect x="1.5" y="1.5" width="397" height="167" rx="17" fill="none" stroke="#fda4af" stroke-opacity=".5" stroke-width="3"/><path d="M26 34h60l18 -16h44" fill="none" stroke="#fda4af" stroke-width="3"/><circle class="n" cx="154" cy="18" r="6" fill="#fda4af"/><text x="26" y="80" font-size="31" font-weight="700" fill="#f8fafc">Ziganoryx Studio</text><text x="26" y="117" font-size="22" fill="#cbd5e1">Building applications</text><text x="26" y="149" font-size="18" fill="#fda4af">software studio</text></svg>
