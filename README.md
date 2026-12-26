@@ -32,8 +32,6 @@ Electrical and Electronics Engineer with an MSc and an academic background in Co
 | Web & databases | React, Django, Node.js, HTML, CSS, PostgreSQL, MySQL |
 | Development | Git, Linux, GitHub Actions, GCC, GNU Make, Docker |
 
-<p align="center"><img src="https://skillicons.dev/icons?i=python,c,cpp,cs,js,matlab,pytorch,tensorflow,opencv,arduino,react,django,nodejs,postgres,git,linux,docker&amp;perline=9" alt="Technology stack"/></p>
-
 ## Featured public projects
 
 <p align="center">
@@ -66,63 +64,16 @@ Electrical and Electronics Engineer with an MSc and an academic background in Co
 | Applications | [Sarmalix](https://github.com/cavusogluercument/sarmalix) · [Bilvion Focus](https://github.com/cavusogluercument/bilvion-focus) · [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) |
 | Learning resources | [Python](https://github.com/cavusogluercument/pythonnotes) · [Python OOP](https://github.com/cavusogluercument/pythonoopnote) · [HTML](https://github.com/cavusogluercument/htmlnotes) |
 
-## GitHub activity
+## Portfolio website
 
-<p align="center"><img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cavusogluercument&amp;theme=github_dark" alt="Contribution overview"/></p>
-<p align="center"><img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=cavusogluercument&amp;theme=github_dark" alt="GitHub statistics"/> <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=cavusogluercument&amp;theme=github_dark" alt="Repository languages"/></p>
+[Visit the portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Résumé](resume.html) · [Research](research.html) · [Project catalog](PROJECTS.md) · [Türkçe](README.tr.md)
 
-## Professional interests
-
-AI and ML engineering · Embedded software · Robotics · Research and development · Industrial automation · Software engineering
-
-Open to engineering opportunities and research collaborations. Connect via [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) or [email](mailto:cavusogludeveloper@gmail.com).
-
----
-
-<p align="center"><em>Engineering solutions through research, innovation and technology.</em></p>
-
-## Personal portfolio website
-
-[Website source](index.html) · [Résumé](resume.html) · [Research](research.html) · [Project catalog](PROJECTS.md)
-
-[![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml)
-
-**[Visit portfolio](https://cavusogluercument.github.io/cavusogluercument/)** — GitHub Pages enabled; live browser verification pending.
-
-## Automated quality and screenshot reports
-
-[![Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) [![Lighthouse audit](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml) [![Portfolio screenshots](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml/badge.svg)](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml)
-
-After successful runs, download Lighthouse reports and real desktop/mobile browser captures from the corresponding Actions run's Artifacts section. Captures show portfolio pages, not the underlying applications. Artifacts are retained for 14 days.
-
-[First verified screenshot run — 40 PNG files](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50620936419)
-
-## Real portfolio screenshots
-
-| Desktop | Mobile |
+| Desktop preview | Mobile preview |
 |---|---|
-| [![Desktop portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png) | [![Mobile portfolio](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png) |
+| [![Desktop portfolio preview](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots) | [![Mobile portfolio preview](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots) |
 
-[Browse all 40 captures](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
+[Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Lighthouse audits](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml) · [Screenshot workflow](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml)
 
-## Verified Lighthouse results
+## Contact
 
-| Category | EN | TR |
-|---|---:|---:|
-| Performance | 100 | 100 |
-| Accessibility | 100 | 100 |
-| Best practices | 100 | 100 |
-| SEO | 92 | 92 |
-
-Median of three runs per page on the local CI server. [Audit report](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50621102946)
-
-## Latest Lighthouse verification — 20 December 2026
-
-| Category | English landing page | Turkish landing page |
-|---|---:|---:|
-| Performance | 100 | 100 |
-| Accessibility | 100 | 100 |
-| Best practices | 100 | 100 |
-| SEO | 100 | 100 |
-
-Median of three runs per page. [Lighthouse report](https://github.com/cavusogluercument/cavusogluercument/actions/runs/50625267147)
+Open to engineering opportunities and research collaboration. [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com)
