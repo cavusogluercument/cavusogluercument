@@ -1,12 +1,6 @@
 <div align="center">
 
-# Ercüment Çavuşoğlu
-
-**Veri Bilimi ve Makine Öğrenmesi · Elektrik-Elektronik Yüksek Mühendisi**
-
-*Bilimsel veriden tahmine, fiziksel sistemlerden yazılıma.*
-
-<img src="assets/engineering-banner.svg" alt="Mühendislik portföyü kapağı" width="100%">
+<img src="assets/hero.tr.svg" alt="Ercüment Çavuşoğlu" width="100%">
 
 [Portföy](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Projeler](PROJECTS.md) · [Araştırmalar](https://cavusogluercument.github.io/cavusogluercument/research.tr.html) · [Özgeçmiş](https://cavusogluercument.github.io/cavusogluercument/resume.tr.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [E-posta](mailto:cavusogludeveloper@gmail.com) · [English](README.md)
 
@@ -14,15 +8,24 @@
 
 ---
 
-### Neler geliştiriyorum?
+```python
+class Ercument:
+    unvan     = "Elektrik-Elektronik Yüksek Mühendisi"
+    tez       = "Nükleer tesir kesiti tahmini (makine öğrenmesi)"
+    odak      = ["veri bilimi", "makine öğrenmesi", "gömülü sistemler"]
+    arac_kutu = ["Python", "PyTorch", "scikit-learn", "OpenCV", "SQL"]
+```
 
-| 🧠 Veri bilimi ve yapay zekâ | ⚡ Gömülü sistemler | 🛠️ Yazılım |
-|:---|:---|:---|
-| Bilimsel veri analizi, bilgisayarlı görü ve makine öğrenmesi | ESP32, STM32, CAN haberleşmesi ve donanım entegrasyonu | Web uygulamaları, geliştirici araçları ve kullanışlı arayüzler |
+### 🔁 Uçtan uca nasıl çalışırım?
+
+```mermaid
+flowchart TD
+    A["📡 Sinyal<br/>ESP32 · STM32 · CAN"] --> B["🧹 Veri<br/>Python · SQL"] --> C["🧠 Model<br/>scikit-learn · PyTorch"] --> D["🚀 Ürün<br/>Django · React"]
+```
 
 Giresun Üniversitesi Elektrik-Elektronik Mühendisliği yüksek lisans mezunuyum. Tez çalışmamda nükleer reaksiyon tesir kesitlerini makine öğrenmesiyle tahmin ettim. Batarya dengeleme, kontrol sistemleri ve tekrarlanabilir mühendislik çalışmalarına da odaklanıyorum.
 
-### Seçilmiş projeler
+### 🔬 Seçilmiş projeler
 
 <p align="center">
   <a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img src="assets/projects/esp32-can-telemetry-node.svg" width="48%" alt="esp32 can telemetry node project card"></a>

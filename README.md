@@ -1,12 +1,6 @@
 <div align="center">
 
-# Ercüment Çavuşoğlu
-
-**Data Science & Machine Learning · MSc Electrical & Electronics Engineer**
-
-*From scientific data to predictions, from physical systems to software.*
-
-<img src="assets/engineering-banner.svg" alt="Engineering portfolio banner" width="100%">
+<img src="assets/hero.svg" alt="Ercüment Çavuşoğlu" width="100%">
 
 [Portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Projects](PROJECTS.md) · [Research](https://cavusogluercument.github.io/cavusogluercument/research.html) · [Résumé](https://cavusogluercument.github.io/cavusogluercument/resume.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com) · [Türkçe](README.tr.md)
 
@@ -14,15 +8,24 @@
 
 ---
 
-### What I build
+```python
+class Ercument:
+    title    = "MSc Electrical & Electronics Engineer"
+    thesis   = "Nuclear cross section prediction with ML"
+    focus    = ["data science", "machine learning", "embedded systems"]
+    toolbox  = ["Python", "PyTorch", "scikit-learn", "OpenCV", "SQL"]
+```
 
-| 🧠 Data science & AI | ⚡ Embedded systems | 🛠️ Software |
-|:---|:---|:---|
-| Scientific data analysis, computer vision and machine learning | ESP32, STM32, CAN communication and hardware integration | Web applications, developer tools and practical interfaces |
+### 🔁 How I work, end to end
+
+```mermaid
+flowchart TD
+    A["📡 Signal<br/>ESP32 · STM32 · CAN"] --> B["🧹 Data<br/>Python · SQL"] --> C["🧠 Model<br/>scikit-learn · PyTorch"] --> D["🚀 Product<br/>Django · React"]
+```
 
 I hold an MSc in Electrical and Electronics Engineering from Giresun University. My research used machine learning to estimate nuclear reaction cross sections. I also explore battery balancing, control systems and reproducible engineering workflows.
 
-### Selected work
+### 🔬 Selected work
 
 <p align="center">
   <a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img src="assets/projects/esp32-can-telemetry-node.svg" width="48%" alt="esp32 can telemetry node project card"></a>
