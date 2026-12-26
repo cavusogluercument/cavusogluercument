@@ -2,13 +2,13 @@
 
 # Ercüment Çavuşoğlu
 
-**Electrical & Electronics Engineer · MSc**
+**Data Science & Machine Learning · MSc Electrical & Electronics Engineer**
 
-*From physical systems to useful software.*
+*From scientific data to predictions, from physical systems to software.*
 
 <img src="assets/engineering-banner.svg" alt="Engineering portfolio banner" width="100%">
 
-[Portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Projects](PROJECTS.md) · [Research](research.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com) · [Türkçe](README.tr.md)
+[Portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Projects](PROJECTS.md) · [Research](https://cavusogluercument.github.io/cavusogluercument/research.html) · [Résumé](https://cavusogluercument.github.io/cavusogluercument/resume.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com) · [Türkçe](README.tr.md)
 
 </div>
 
@@ -16,9 +16,9 @@
 
 ### What I build
 
-| ⚡ Embedded systems | 🧠 Applied AI | 🛠️ Software |
+| 🧠 Data science & AI | ⚡ Embedded systems | 🛠️ Software |
 |:---|:---|:---|
-| ESP32, STM32, CAN communication and hardware integration | Scientific data analysis, computer vision and machine learning | Web applications, developer tools and practical interfaces |
+| Scientific data analysis, computer vision and machine learning | ESP32, STM32, CAN communication and hardware integration | Web applications, developer tools and practical interfaces |
 
 I hold an MSc in Electrical and Electronics Engineering from Giresun University. My research used machine learning to estimate nuclear reaction cross sections. I also explore battery balancing, control systems and reproducible engineering workflows.
 
@@ -57,14 +57,6 @@ I hold an MSc in Electrical and Electronics Engineering from Giresun University.
 - Interests: battery balancing, robotics, renewable energy, control systems and signal processing.
 
 </details>
-
-### Portfolio preview
-
-| Desktop | Mobile |
-|:---:|:---:|
-| [![Desktop portfolio screenshot](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://cavusogluercument.github.io/cavusogluercument/) | [![Mobile portfolio screenshot](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://cavusogluercument.github.io/cavusogluercument/) |
-
-[View the site](https://cavusogluercument.github.io/cavusogluercument/) · [Résumé](resume.html) · [Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Screenshot gallery](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
 
 ---
 

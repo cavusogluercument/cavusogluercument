@@ -2,13 +2,13 @@
 
 # Ercüment Çavuşoğlu
 
-**Elektrik-Elektronik Mühendisi · Yüksek Lisans**
+**Veri Bilimi ve Makine Öğrenmesi · Elektrik-Elektronik Yüksek Mühendisi**
 
-*Fiziksel sistemlerden işe yarayan yazılımlara.*
+*Bilimsel veriden tahmine, fiziksel sistemlerden yazılıma.*
 
 <img src="assets/engineering-banner.svg" alt="Mühendislik portföyü kapağı" width="100%">
 
-[Portföy](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Projeler](PROJECTS.md) · [Araştırmalar](research.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [E-posta](mailto:cavusogludeveloper@gmail.com) · [English](README.md)
+[Portföy](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Projeler](PROJECTS.md) · [Araştırmalar](https://cavusogluercument.github.io/cavusogluercument/research.tr.html) · [Özgeçmiş](https://cavusogluercument.github.io/cavusogluercument/resume.tr.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [E-posta](mailto:cavusogludeveloper@gmail.com) · [English](README.md)
 
 </div>
 
@@ -16,9 +16,9 @@
 
 ### Neler geliştiriyorum?
 
-| ⚡ Gömülü sistemler | 🧠 Uygulamalı yapay zekâ | 🛠️ Yazılım |
+| 🧠 Veri bilimi ve yapay zekâ | ⚡ Gömülü sistemler | 🛠️ Yazılım |
 |:---|:---|:---|
-| ESP32, STM32, CAN haberleşmesi ve donanım entegrasyonu | Bilimsel veri analizi, bilgisayarlı görü ve makine öğrenmesi | Web uygulamaları, geliştirici araçları ve kullanışlı arayüzler |
+| Bilimsel veri analizi, bilgisayarlı görü ve makine öğrenmesi | ESP32, STM32, CAN haberleşmesi ve donanım entegrasyonu | Web uygulamaları, geliştirici araçları ve kullanışlı arayüzler |
 
 Giresun Üniversitesi Elektrik-Elektronik Mühendisliği yüksek lisans mezunuyum. Tez çalışmamda nükleer reaksiyon tesir kesitlerini makine öğrenmesiyle tahmin ettim. Batarya dengeleme, kontrol sistemleri ve tekrarlanabilir mühendislik çalışmalarına da odaklanıyorum.
 
@@ -57,14 +57,6 @@ Giresun Üniversitesi Elektrik-Elektronik Mühendisliği yüksek lisans mezunuyu
 - İlgi alanları: batarya dengeleme, robotik, yenilenebilir enerji, kontrol ve sinyal işleme.
 
 </details>
-
-### Portföy önizlemesi
-
-| Masaüstü | Mobil |
-|:---:|:---:|
-| [![Masaüstü portföy ekran görüntüsü](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png)](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) | [![Mobil portföy ekran görüntüsü](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png)](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) |
-
-[Siteyi aç](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Özgeçmiş](resume.tr.html) · [Portföy kontrolleri](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Ekran görüntüleri](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
 
 ---
 
