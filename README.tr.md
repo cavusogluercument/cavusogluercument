@@ -1,53 +1,75 @@
+<div align="center">
+
 # Ercüment Çavuşoğlu
 
-[English](README.md) | Türkçe
+**Elektrik-Elektronik Mühendisi · Yüksek Lisans**
 
-![Mühendislik portföyü](assets/engineering-banner.svg)
+*Fiziksel sistemlerden işe yarayan yazılımlara.*
 
-## Hakkımda
+<img src="assets/engineering-banner.svg" alt="Mühendislik portföyü kapağı" width="100%">
 
-Elektrik-elektronik mühendisliği yüksek lisans mezunuyum. Yapay zekâ, gömülü sistemler, bilimsel hesaplama ve yazılım geliştirme alanlarında çalışmalar yürütüyorum.
+[Portföy](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Projeler](PROJECTS.md) · [Araştırmalar](research.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [E-posta](mailto:cavusogludeveloper@gmail.com) · [English](README.md)
 
-## Eğitim
+</div>
 
-- Giresun Üniversitesi — Elektrik-Elektronik Mühendisliği, yüksek lisans (3.75/4.00)
-- Elektrik-Elektronik Mühendisliği, lisans
-- Bilgisayar Programcılığı, ön lisans
+---
 
-## Teknik yetkinlikler
+### Neler geliştiriyorum?
 
-Python, C/C++, C#, JavaScript, SQL, MATLAB, Simulink, ESP32, STM32, FreeRTOS, PyTorch, TensorFlow, OpenCV, React, Django, PostgreSQL ve Git.
+| ⚡ Gömülü sistemler | 🧠 Uygulamalı yapay zekâ | 🛠️ Yazılım |
+|:---|:---|:---|
+| ESP32, STM32, CAN haberleşmesi ve donanım entegrasyonu | Bilimsel veri analizi, bilgisayarlı görü ve makine öğrenmesi | Web uygulamaları, geliştirici araçları ve kullanışlı arayüzler |
 
-## Öne çıkan projeler
+Giresun Üniversitesi Elektrik-Elektronik Mühendisliği yüksek lisans mezunuyum. Tez çalışmamda nükleer reaksiyon tesir kesitlerini makine öğrenmesiyle tahmin ettim. Batarya dengeleme, kontrol sistemleri ve tekrarlanabilir mühendislik çalışmalarına da odaklanıyorum.
+
+### Seçilmiş projeler
 
 <p align="center">
-<a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img width="48%" src="assets/projects/esp32-can-telemetry-node.svg" alt="ESP32 CAN Telemetry"/></a>
-<a href="https://github.com/cavusogluercument/ziganoryx-studio"><img width="48%" src="assets/projects/ziganoryx-studio.svg" alt="Ziganoryx Studio"/></a>
-<a href="https://github.com/cavusogluercument/sarmalix"><img width="48%" src="assets/projects/sarmalix.svg" alt="Sarmalix"/></a>
-<a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img width="48%" src="assets/projects/mini-ada-route-planner.svg" alt="Mini Ada Route Planner"/></a>
-<a href="https://github.com/cavusogluercument/vizorvia"><img width="48%" src="assets/projects/vizorvia.svg" alt="Vizorvia"/></a>
-<a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img width="48%" src="assets/projects/pythoncalculationapplication.svg" alt="Python Calculation"/></a>
+  <a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img src="assets/projects/esp32-can-telemetry-node.svg" width="48%" alt="esp32 can telemetry node project card"></a>
+  <a href="https://github.com/cavusogluercument/sarmalix"><img src="assets/projects/sarmalix.svg" width="48%" alt="sarmalix project card"></a>
+  <a href="https://github.com/cavusogluercument/ziganoryx-studio"><img src="assets/projects/ziganoryx-studio.svg" width="48%" alt="ziganoryx studio project card"></a>
+  <a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img src="assets/projects/mini-ada-route-planner.svg" width="48%" alt="mini ada route planner project card"></a>
+  <a href="https://github.com/cavusogluercument/vizorvia"><img src="assets/projects/vizorvia.svg" width="48%" alt="vizorvia project card"></a>
+  <a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img src="assets/projects/pythoncalculationapplication.svg" width="48%" alt="pythoncalculationapplication project card"></a>
 </p>
 
-| Proje | Odak alanı |
-|---|---|
-| [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Gömülü yazılım, CAN haberleşmesi ve telemetri |
-| [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | Yazılım stüdyosu projesi |
-| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android ders çalışma ve odaklanma uygulaması |
-| [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | C++ rota planlama ve algoritmalar |
-| [Vizorvia](https://github.com/cavusogluercument/vizorvia) | Web uygulaması |
-| [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Matematiksel ve bilimsel hesaplama |
+| Proje | Kısa açıklama |
+|:---|:---|
+| [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | CAN üzerinden gömülü telemetri ve haberleşme. |
+| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Ders çalışma ve odaklanma için Android çalışma alanı. |
+| [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | Uygulama geliştirmeye yönelik yazılım stüdyosu projesi. |
+| [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | C++ ile rota planlama algoritmaları. |
+| [Vizorvia](https://github.com/cavusogluercument/vizorvia) | Web uygulaması projesi. |
+| [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Python ile matematiksel ve bilimsel hesaplamalar. |
 
-## İletişim
+[Tüm açık projeleri incele →](PROJECTS.md)
 
-[LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [E-posta](mailto:cavusogludeveloper@gmail.com) · [Tüm depolar](https://github.com/cavusogluercument?tab=repositories)
+### Kullandığım araçlar
 
-## Portföy sitesi
+`Python` `C / C++` `C#` `JavaScript` `SQL` · `PyTorch` `scikit-learn` `OpenCV` · `ESP32` `STM32` `CAN` · `MATLAB` `Simulink` `Simscape` · `React` `Django` `Git`
 
-[Portföyü aç](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Özgeçmiş](resume.tr.html) · [Araştırmalar](research.html) · [Proje kataloğu](PROJECTS.md) · [English](README.md)
+<details>
+<summary><strong>Eğitim ve araştırma</strong></summary>
 
-| Masaüstü önizleme | Mobil önizleme |
-|---|---|
-| [![Masaüstü portföy önizlemesi](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png)](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots) | [![Mobil portföy önizlemesi](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png)](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots) |
+- **Elektrik-Elektronik Mühendisliği yüksek lisans**, Giresun Üniversitesi — 3,75/4,00.
+- **Elektrik-Elektronik Mühendisliği lisans**; **Bilgisayar Programcılığı ön lisans**.
+- Tez: nükleer reaksiyon tesir kesitlerinin makine öğrenmesiyle tahmini.
+- İlgi alanları: batarya dengeleme, robotik, yenilenebilir enerji, kontrol ve sinyal işleme.
 
-[Portföy kontrolleri](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Lighthouse raporları](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml) · [Ekran görüntüleri](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml)
+</details>
+
+### Portföy önizlemesi
+
+| Masaüstü | Mobil |
+|:---:|:---:|
+| [![Masaüstü portföy ekran görüntüsü](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-desktop.png)](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) | [![Mobil portföy ekran görüntüsü](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index.tr-mobile.png)](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) |
+
+[Siteyi aç](https://cavusogluercument.github.io/cavusogluercument/index.tr.html) · [Özgeçmiş](resume.tr.html) · [Portföy kontrolleri](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Ekran görüntüleri](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
+
+---
+
+<div align="center">
+
+**Bir proje fikrin mi var?** [İletişime geç](mailto:cavusogludeveloper@gmail.com).
+
+</div>
