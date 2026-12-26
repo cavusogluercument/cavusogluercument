@@ -1,79 +1,75 @@
-<h1 align="center">Ercüment Çavuşoğlu</h1>
-<p align="center"><strong>Electrical & Electronics Engineer | MSc</strong></p>
-<p align="center">Artificial Intelligence · Embedded Systems · Software Engineering · R&D</p>
-<p align="center"><img src="assets/engineering-banner.svg" alt="Engineering portfolio banner" width="100%"/></p>
-<p align="center">English · <a href="README.tr.md">Türkçe</a></p>
-<p align="center"><a href="https://www.linkedin.com/in/cavusogluercument/">LinkedIn</a> · <a href="mailto:cavusogludeveloper@gmail.com">Email</a> · <a href="https://github.com/cavusogluercument?tab=repositories">Repositories</a></p>
+<div align="center">
 
-## About me
+# Ercüment Çavuşoğlu
 
-Electrical and Electronics Engineer with an MSc and an academic background in Computer Programming. My work combines scientific computing, intelligent systems, embedded software and application development. I am interested in reliable hardware–software integration, reproducible research and practical engineering solutions.
+**Electrical & Electronics Engineer · MSc**
 
-## Education & research
+*From physical systems to useful software.*
 
-| Qualification | Field |
-|---|---|
-| MSc — Giresun University | Electrical and Electronics Engineering (GPA: 3.75/4.00) |
-| BSc | Electrical and Electronics Engineering |
-| Associate degree | Computer Programming |
+<img src="assets/engineering-banner.svg" alt="Engineering portfolio banner" width="100%">
 
-**Master's research:** Machine learning prediction of nuclear reaction cross sections using regression, scientific data analysis and computational modeling.
+[Portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Projects](PROJECTS.md) · [Research](research.html) · [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com) · [Türkçe](README.tr.md)
 
-**Engineering research interests:** Active battery balancing (EQUAL-GATE), renewable energy, control systems, robotics and signal processing.
+</div>
 
-## Technical toolkit
+---
 
-| Domain | Technologies |
-|---|---|
-| Programming | Python, C, C++, C#, JavaScript, SQL |
-| AI & scientific computing | PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, NumPy, pandas |
-| Embedded systems | ESP32, STM32, ARM Cortex-M, Arduino, CAN, FreeRTOS |
-| Engineering | MATLAB, Simulink, Simscape, Altium Designer, KiCad |
-| Web & databases | React, Django, Node.js, HTML, CSS, PostgreSQL, MySQL |
-| Development | Git, Linux, GitHub Actions, GCC, GNU Make, Docker |
+### What I build
 
-## Featured public projects
+| ⚡ Embedded systems | 🧠 Applied AI | 🛠️ Software |
+|:---|:---|:---|
+| ESP32, STM32, CAN communication and hardware integration | Scientific data analysis, computer vision and machine learning | Web applications, developer tools and practical interfaces |
+
+I hold an MSc in Electrical and Electronics Engineering from Giresun University. My research used machine learning to estimate nuclear reaction cross sections. I also explore battery balancing, control systems and reproducible engineering workflows.
+
+### Selected work
 
 <p align="center">
-<a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img width="48%" src="assets/projects/esp32-can-telemetry-node.svg" alt="ESP32 CAN Telemetry"/></a>
-<a href="https://github.com/cavusogluercument/ziganoryx-studio"><img width="48%" src="assets/projects/ziganoryx-studio.svg" alt="Ziganoryx Studio"/></a>
-<a href="https://github.com/cavusogluercument/sarmalix"><img width="48%" src="assets/projects/sarmalix.svg" alt="Sarmalix"/></a>
-<a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img width="48%" src="assets/projects/mini-ada-route-planner.svg" alt="Mini Ada Route Planner"/></a>
-<a href="https://github.com/cavusogluercument/vizorvia"><img width="48%" src="assets/projects/vizorvia.svg" alt="Vizorvia"/></a>
-<a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img width="48%" src="assets/projects/pythoncalculationapplication.svg" alt="Python Calculation"/></a>
+  <a href="https://github.com/cavusogluercument/esp32-can-telemetry-node"><img src="assets/projects/esp32-can-telemetry-node.svg" width="48%" alt="esp32 can telemetry node project card"></a>
+  <a href="https://github.com/cavusogluercument/sarmalix"><img src="assets/projects/sarmalix.svg" width="48%" alt="sarmalix project card"></a>
+  <a href="https://github.com/cavusogluercument/ziganoryx-studio"><img src="assets/projects/ziganoryx-studio.svg" width="48%" alt="ziganoryx studio project card"></a>
+  <a href="https://github.com/cavusogluercument/mini-ada-route-planner"><img src="assets/projects/mini-ada-route-planner.svg" width="48%" alt="mini ada route planner project card"></a>
+  <a href="https://github.com/cavusogluercument/vizorvia"><img src="assets/projects/vizorvia.svg" width="48%" alt="vizorvia project card"></a>
+  <a href="https://github.com/cavusogluercument/pythoncalculationapplication"><img src="assets/projects/pythoncalculationapplication.svg" width="48%" alt="pythoncalculationapplication project card"></a>
 </p>
 
-| Project | Focus |
-|---|---|
-| [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Embedded firmware, CAN communication and telemetry |
-| [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | Software studio project |
-| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | Android study and focus workspace |
-| [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | C++ route planning and algorithms |
-| [Vizorvia](https://github.com/cavusogluercument/vizorvia) | Web application project |
-| [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Mathematical and scientific computing |
+| Project | The idea |
+|:---|:---|
+| [ESP32 CAN Telemetry Node](https://github.com/cavusogluercument/esp32-can-telemetry-node) | Capture and communicate embedded telemetry over CAN. |
+| [Sarmalix](https://github.com/cavusogluercument/sarmalix) | An Android workspace for studying and staying focused. |
+| [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) | A software studio project for building applications. |
+| [Mini Ada Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) | Explore route planning with C++ algorithms. |
+| [Vizorvia](https://github.com/cavusogluercument/vizorvia) | A web application project. |
+| [Python Calculation Application](https://github.com/cavusogluercument/pythoncalculationapplication) | Mathematical and scientific calculations in Python. |
 
-## Project directory
+[Explore all public projects →](PROJECTS.md)
 
-[Browse the complete public repository directory](PROJECTS.md).
+### Tools I work with
 
-| Category | Repositories |
-|---|---|
-| Embedded systems | [CAN Telemetry](https://github.com/cavusogluercument/esp32-can-telemetry-node) |
-| Algorithms & C++ | [Route Planner](https://github.com/cavusogluercument/mini-ada-route-planner) · [Stack Editor](https://github.com/cavusogluercument/cpp-stack-text-editor) · [Matrix Encoder](https://github.com/cavusogluercument/cpp-matrix-text-encoder) · [Divisible Sum Pairs](https://github.com/cavusogluercument/cpp-divisible-sum-pairs) |
-| Full-stack & web | [E-Commerce](https://github.com/cavusogluercument/e-commercesitedesign) · [Stock Management](https://github.com/cavusogluercument/djangostockapplication) · [Software Company](https://github.com/cavusogluercument/software_company_project) · [Django Blog](https://github.com/cavusogluercument/djangoblogapplication) |
-| Applications | [Sarmalix](https://github.com/cavusogluercument/sarmalix) · [Bilvion Focus](https://github.com/cavusogluercument/bilvion-focus) · [Ziganoryx Studio](https://github.com/cavusogluercument/ziganoryx-studio) |
-| Learning resources | [Python](https://github.com/cavusogluercument/pythonnotes) · [Python OOP](https://github.com/cavusogluercument/pythonoopnote) · [HTML](https://github.com/cavusogluercument/htmlnotes) |
+`Python` `C / C++` `C#` `JavaScript` `SQL` · `PyTorch` `scikit-learn` `OpenCV` · `ESP32` `STM32` `CAN` · `MATLAB` `Simulink` `Simscape` · `React` `Django` `Git`
 
-## Portfolio website
+<details>
+<summary><strong>Education and research</strong></summary>
 
-[Visit the portfolio](https://cavusogluercument.github.io/cavusogluercument/) · [Résumé](resume.html) · [Research](research.html) · [Project catalog](PROJECTS.md) · [Türkçe](README.tr.md)
+- **MSc, Electrical and Electronics Engineering**, Giresun University — GPA 3.75/4.00.
+- **BSc, Electrical and Electronics Engineering**; **Associate degree, Computer Programming**.
+- Master's research: machine learning prediction of nuclear reaction cross sections.
+- Interests: battery balancing, robotics, renewable energy, control systems and signal processing.
 
-| Desktop preview | Mobile preview |
-|---|---|
-| [![Desktop portfolio preview](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots) | [![Mobile portfolio preview](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots) |
+</details>
 
-[Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Lighthouse audits](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/lighthouse.yml) · [Screenshot workflow](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-screenshots.yml)
+### Portfolio preview
 
-## Contact
+| Desktop | Mobile |
+|:---:|:---:|
+| [![Desktop portfolio screenshot](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-desktop.png)](https://cavusogluercument.github.io/cavusogluercument/) | [![Mobile portfolio screenshot](https://raw.githubusercontent.com/cavusogluercument/cavusogluercument/portfolio-screenshots/screenshots/index-mobile.png)](https://cavusogluercument.github.io/cavusogluercument/) |
 
-Open to engineering opportunities and research collaboration. [LinkedIn](https://www.linkedin.com/in/cavusogluercument/) · [Email](mailto:cavusogludeveloper@gmail.com)
+[View the site](https://cavusogluercument.github.io/cavusogluercument/) · [Résumé](resume.html) · [Portfolio checks](https://github.com/cavusogluercument/cavusogluercument/actions/workflows/portfolio-check.yml) · [Screenshot gallery](https://github.com/cavusogluercument/cavusogluercument/tree/portfolio-screenshots/screenshots)
+
+---
+
+<div align="center">
+
+**Have a project in mind?** [Let's connect](mailto:cavusogludeveloper@gmail.com).
+
+</div>
