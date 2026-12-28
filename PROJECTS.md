@@ -52,6 +52,3 @@ This directory covers the public repositories currently visible on my GitHub pro
 | [pythonnotes](https://github.com/cavusogluercument/pythonnotes) | Python learning notes and reference material. |
 | [htmlnotes](https://github.com/cavusogluercument/htmlnotes) | HTML learning notes and reference material. |
 
----
-
-**Note:** The private repository `nuclear-cross-section-ml` is intentionally not listed here. It is not part of the public portfolio.
